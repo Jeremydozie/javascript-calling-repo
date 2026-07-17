@@ -1,0 +1,19 @@
+name: Call Enterprise Reusable CI
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  call-reusable-workflow:
+    uses: Jeremydozie/Javascript-CI-reusable-workflow/.github/workflows/enterprise-reusable-ci.yml@main
+    with:
+      action_ref: v1
+      milliseconds: '2000'
