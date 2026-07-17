@@ -15,5 +15,5 @@ jobs:
   call-reusable-workflow:
     uses: Jeremydozie/Javascript-CI-reusable-workflow/.github/workflows/enterprise-reusable-ci.yml@main
     with:
-      action_ref: v1
+      action_ref: main
       milliseconds: '2000'
